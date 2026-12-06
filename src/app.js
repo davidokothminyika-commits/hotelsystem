@@ -129,7 +129,7 @@ export function createApp() {
 
     // 4. Parse request bodies and cookies.
     app.use(express.json({ limit: '1mb' }));
-    app.use(express.urlencoded({ extended: true, limit: '1mb' }));
+        app.use(express.urlencoded({ extended: true, limit: '1mb' }));
     app.use(cookieParser(env.cookieSecret));
 
     // Request logging. 'dev' format is readable; production logs stay terse.
